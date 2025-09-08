@@ -1,0 +1,242 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>E. Jayasri | BCA Student Portfolio</title>
+  <meta name="description" content="Portfolio of E. Jayasri – BCA 2nd year student. Projects, skills, education, certificates and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-wPfN6FAfM0r5qQ9p7m7Zt0h8zC7qU5cTt9tHkQp2wqE8d6sXqfM7i2H7w1k3S1dXf1gkWlLQb8a0dJqv1YH0Kw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    :root{
+      --pink:#ff4db8;       /* bright pink */
+      --pink-600:#d6338a;
+      --blue:#4da3ff;       /* sky blue */
+      --violet:#7a00b5;
+      --ink:#120b1a;        /* near-black */
+      --card:#ffffff;
+      --muted:#f4f4f6;
+      --glass: rgba(255,255,255,.08);
+    }*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  color:#fff;
+  background: linear-gradient(135deg, var(--pink) 0%, #a000c6 40%, #39006b 70%, #0d1236 100%);
+  min-height:100dvh;
+  background-attachment: fixed;
+}
+
+/* Top gradient banner overlay */
+.overlay{position:fixed;inset:0;pointer-events:none;background: radial-gradient(50% 50% at 20% 0%, rgba(77,163,255,.25), transparent 60%), radial-gradient(50% 50% at 80% 0%, rgba(255,77,184,.2), transparent 60%);}    
+
+/* NAV */
+header{
+  position:sticky;top:0;z-index:50;backdrop-filter: blur(10px);
+  background:linear-gradient(180deg, rgba(0,0,0,.55), rgba(0,0,0,.35));
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav{max-width:1080px;margin:auto;display:flex;align-items:center;gap:20px;padding:14px 20px}
+.brand{font-family:'Playfair Display', serif;font-size:26px;letter-spacing:.5px;}
+.brand span{opacity:.75}
+nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-weight:600;opacity:.9;letter-spacing:.3px}
+nav a:hover{opacity:1}
+.menu-btn{display:none;border:1px solid rgba(255,255,255,.3);padding:8px 10px;border-radius:10px;background:transparent;color:#fff}
+
+/* HERO */
+.hero{max-width:1080px;margin:auto;padding:80px 20px 60px;display:grid;gap:10px}
+.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:6px 12px;border-radius:999px;font-size:14px}
+h1{font-family:'Playfair Display',serif;font-size:46px;margin:10px 0 6px;line-height:1.1}
+.subtitle{opacity:.9}
+.cta{display:inline-block;margin-top:20px;background:linear-gradient(90deg,var(--blue), var(--pink));color:#0b0720;text-decoration:none;font-weight:800;padding:14px 22px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.35);}
+.cta:hover{filter:brightness(1.05)}
+
+/* SECTIONS */
+section{max-width:1080px;margin:0 auto;padding:60px 20px}
+section h2{font-family:'Playfair Display',serif;font-size:34px;margin:0 0 24px}
+.grid{display:grid;gap:16px}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.two,.three,.four{grid-template-columns:1fr}}
+
+.card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px}
+.card h3{margin:0 0 8px}
+.muted{opacity:.85}
+
+/* Skill chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);font-weight:600}
+
+/* Timeline */
+.timeline{position:relative}
+.timeline:before{content:"";position:absolute;left:10px;top:0;bottom:0;width:2px;background:rgba(255,255,255,.25)}
+.step{position:relative;padding-left:32px;margin:12px 0}
+.step:before{content:"";position:absolute;left:3px;top:6px;width:16px;height:16px;border-radius:999px;background:linear-gradient(90deg,var(--pink),var(--blue));box-shadow:0 0 0 3px rgba(255,255,255,.15)}
+
+/* Footer */
+footer{padding:30px 20px;border-top:1px solid rgba(255,255,255,.1);background:rgba(0,0,0,.35)}
+.footer-inner{max-width:1080px;margin:auto;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.social a{color:#fff;margin-right:14px;opacity:.9}
+.social a:hover{opacity:1}
+
+/* Small helpers */
+.sr{position:absolute;left:-9999px}
+.pill{font-size:12px;opacity:.9;border:1px solid rgba(255,255,255,.25);padding:4px 8px;border-radius:999px}
+
+  </style>
+</head>
+<body>
+  <div class="overlay" aria-hidden="true"></div>
+  <!-- Header/Nav -->
+  <header>
+    <div class="nav">
+      <div class="brand" aria-label="site brand">E. <span>Jayasri</span></div>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars"></i> Menu</button>
+      <nav id="menu" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>  <!-- Hero -->  <main id="home" class="hero">
+    <span class="tag"><i class="fa-solid fa-graduation-cap"></i> BCA Student – 2nd Year</span>
+    <h1>Hello! I'm E. Jayasri</h1>
+    <p class="subtitle">Bachelor of Computer Applications (BCA) student at <strong>Arcot Sri Mahaalakshmi Women's College</strong>. Passionate about front‑end development, problem solving, and clean UI.</p>
+    <a class="cta" href="#about">Know More</a>
+  </main>  <!-- About -->  <section id="about">
+    <h2>About</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>Who I Am</h3>
+        <p class="muted">I'm a curious learner who enjoys building simple, effective web pages and experimenting with <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong>. I believe in consistent practice and documenting my progress.</p>
+      </div>
+      <div class="card">
+        <h3>Quick Info</h3>
+        <p class="muted"><span class="pill">Based in India</span> &nbsp; <span class="pill">Open to internships</span></p>
+        <p class="muted">I completed my schooling (10th–12th) at <strong>Government Higher Secondary School</strong>.</p>
+      </div>
+    </div>
+  </section>  <!-- Education -->  <section id="education">
+    <h2>Education</h2>
+    <div class="card timeline">
+      <div class="step">
+        <h3>BCA – Bachelor of Computer Applications</h3>
+        <p class="muted">2nd Year · Arcot Sri Mahaalakshmi Women's College</p>
+      </div>
+      <div class="step">
+        <h3>Higher Secondary Education</h3>
+        <p class="muted">10th to 12th · Government Higher Secondary School</p>
+      </div>
+    </div>
+  </section>  <!-- Skills -->  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+      <div class="chips">
+        <span class="chip">C++</span>
+        <span class="chip">Python</span>
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">Responsive Design</span>
+        <span class="chip">Git & GitHub</span>
+      </div>
+    </div>
+  </section>  <!-- Hobbies -->  <section id="hobbies">
+    <h2>Hobbies</h2>
+    <div class="grid three">
+      <div class="card"><h3><i class="fa-solid fa-pen-nib"></i> Drawing</h3><p class="muted">Sketching and basic digital art.</p></div>
+      <div class="card"><h3><i class="fa-solid fa-music"></i> Music</h3><p class="muted">Listening to melodic beats while coding.</p></div>
+      <div class="card"><h3><i class="fa-solid fa-feather"></i> Writing</h3><p class="muted">Journaling ideas and notes.</p></div>
+    </div>
+  </section>  <!-- Projects -->  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid two">
+      <article class="card">
+        <h3>Portfolio Website</h3>
+        <p class="muted">A simple personal portfolio built with HTML, CSS and JavaScript featuring smooth scrolling, responsive design and a pink‑blue gradient theme.</p>
+        <p class="muted"><strong>Tech:</strong> HTML · CSS · JavaScript</p>
+      </article>
+      <article class="card">
+        <h3>Practice Mini Apps</h3>
+        <p class="muted">Small exercises like a counter, color switcher and to‑do list to practice DOM manipulation and layout.</p>
+        <p class="muted"><strong>Tech:</strong> JavaScript</p>
+      </article>
+    </div>
+  </section>  <!-- Certificates -->  <section id="certificates">
+    <h2>Certificates</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>Beautician Course Certificate</h3>
+        <p class="muted">Completed a certified beautician course. Built confidence, communication and client‑service skills.</p>
+      </div>
+      <div class="card">
+        <h3>Workshop & Webinars</h3>
+        <p class="muted">Participated in college‑level programming workshops and webinars (HTML/CSS basics, Python intro).</p>
+      </div>
+    </div>
+  </section>  <!-- Contact -->  <section id="contact">
+    <h2>Contact</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>Get in Touch</h3>
+        <p class="muted">I'm looking for opportunities to learn and collaborate. Feel free to reach out!</p>
+        <p><i class="fa-solid fa-envelope"></i> <a style="color:#fff" href="mailto:jjayasri858@gmail.com">jjayasri858@gmail.com</a></p>
+        <p><i class="fa-solid fa-phone"></i> <a style="color:#fff" href="tel:+917904451328">+91 7904451328</a></p>
+      </div>
+      <form class="card" onsubmit="event.preventDefault(); alert('Thanks! Your message is not actually sent in this static demo.');">
+        <h3>Message Me</h3>
+        <label class="sr" for="name">Name</label>
+        <input id="name" required placeholder="Your name" style="width:100%;margin-bottom:10px;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.25);color:#fff" />
+        <label class="sr" for="email">Email</label>
+        <input id="email" type="email" required placeholder="Your email" style="width:100%;margin-bottom:10px;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.25);color:#fff" />
+        <label class="sr" for="msg">Message</label>
+        <textarea id="msg" rows="4" required placeholder="Your message" style="width:100%;margin-bottom:12px;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.25);color:#fff"></textarea>
+        <button type="submit" class="cta" style="border:none;cursor:pointer">Send</button>
+      </form>
+    </div>
+  </section>  <footer>
+    <div class="footer-inner">
+      <div>&copy; <span id="year"></span> E. Jayasri</div>
+      <div class="social">
+        <a href="#home" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>  <script>
+    // Mobile menu toggle
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('menu');
+    function updateMenu(){
+      if (window.innerWidth < 880){
+        btn.style.display = 'inline-flex';
+        menu.style.display = menu.dataset.open === '1' ? 'flex' : 'none';
+        menu.style.flexDirection = 'column';
+        menu.style.gap = '12px';
+        menu.style.padding = '10px 0';
+      } else {
+        btn.style.display = 'none';
+        menu.style.display = 'flex';
+        menu.dataset.open = '0';
+      }
+    }
+    btn?.addEventListener('click', () => {
+      const open = menu.dataset.open === '1';
+      menu.dataset.open = open ? '0' : '1';
+      updateMenu();
+      btn.setAttribute('aria-expanded', (!open).toString());
+    });
+    window.addEventListener('resize', updateMenu);
+    updateMenu();
+
+    // Set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
